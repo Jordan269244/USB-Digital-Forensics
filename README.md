@@ -8,6 +8,16 @@ This project documents a hands-on digital forensics exercise involving the acqui
 - **Autopsy:** Examined files, metadata, and filesystem structures.
 - **PowerShell:** Calculated SHA-256 hashes and compared file integrity.
 
+## Technical Skills Demonstrated
+
+- **Digital Forensics:** Evidence acquisition, preservation, and examination.
+- **Forensic Imaging:** Creating E01 forensic images using FTK Imager.
+- **Filesystem Analysis:** Examining FAT32 partitions, directory structures, and unallocated space.
+- **File Integrity:** Calculating and comparing MD5 and SHA-256 hashes.
+- **Evidence Analysis:** Reviewing file metadata and identifying potentially relevant artifacts using Autopsy.
+- **PowerShell:** Using command-line tools to calculate cryptographic hashes.
+- **Documentation:** Recording investigative procedures, observations, and limitations.
+
 ## Investigation Activities
 
 ### 1. Forensic Acquisition
