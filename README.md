@@ -20,28 +20,25 @@ This project documents a hands-on digital forensics exercise involving the acqui
 
 ## Investigation Activities
 
-### 1. Forensic Acquisition
+### 1. FTK Imager — USB Acquisition and Examination
 - Identified a PNY USB storage device.
 - Examined its FAT32 filesystem.
 - Created an E01 forensic image using FTK Imager.
 - Enabled image verification during acquisition.
-
-### 2. Filesystem Examination
-- Examined the partition structure.
-- Identified the root directory and unallocated space.
+- Examined the partition structure, root directory, and unallocated space.
 - Observed zero-filled data in selected unallocated regions.
-- Examined filesystem contents and metadata.
 
-### 3. Hash Verification
+### 2. Autopsy — Practice File Examination
+- Created a separate practice case using sample text files.
+- Examined file contents and metadata.
+- Reviewed file sizes, timestamps, and cryptographic hashes.
+- Observed that some timestamps were unavailable or displayed as zero.
+
+### 3. PowerShell — SHA-256 Hash Comparison
 - Calculated SHA-256 hashes for sample files.
 - Modified a copy of a sample text file.
-- Compared the original and modified hashes.
+- Compared the original and modified file hashes.
 - Observed that a small content change produced a completely different hash.
-
-### 4. Evidence Examination
-- Used Autopsy to examine sample text files.
-- Reviewed file metadata, file sizes, and cryptographic hashes.
-- Observed that some timestamps were unavailable or displayed as zero.
 
 ## Key Findings
 - Cryptographic hashes can help identify changes to file contents.
